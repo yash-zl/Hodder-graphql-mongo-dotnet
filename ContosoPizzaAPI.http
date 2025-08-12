@@ -1,0 +1,6 @@
+@ContosoPizzaAPI_HostAddress = http://localhost:5186
+
+GET {{ContosoPizzaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
